@@ -1,0 +1,186 @@
+[
+  {
+    "id": "job_001",
+    "company": "AMD",
+    "role": "Software Engineer Intern",
+    "min_cgpa": 7.5,
+    "skills": ["C++", "Python", "Operating Systems", "Data Structures"],
+    "description": "Work on system software, performance optimization, and internal developer tools."
+  },
+  {
+    "id": "job_002",
+    "company": "Google",
+    "role": "Backend Intern",
+    "min_cgpa": 8.0,
+    "skills": ["Python", "Distributed Systems", "Databases", "APIs"],
+    "description": "Build scalable backend services and APIs used by millions of users."
+  },
+  {
+    "id": "job_003",
+    "company": "StartupX",
+    "role": "Full Stack Developer Intern",
+    "min_cgpa": 7.0,
+    "skills": ["React", "JavaScript", "REST APIs", "Python"],
+    "description": "Develop full-stack web applications and integrate frontend with backend services."
+  },
+  {
+    "id": "job_004",
+    "company": "DataCorp",
+    "role": "Data Science Intern",
+    "min_cgpa": 8.5,
+    "skills": ["Python", "Machine Learning", "Statistics", "Data Visualization"],
+    "description": "Analyze large datasets to extract insights and build predictive models."
+  },
+    {
+        "id": "job_005",
+        "company": "FinTech Solutions",
+        "role": "DevOps Intern",
+        "min_cgpa": 7.8,
+        "skills": ["AWS", "Docker", "Kubernetes", "CI/CD"],
+        "description": "Implement and maintain cloud infrastructure and automate deployment pipelines."
+    },
+    {
+        "id": "job_006",
+        "company": "HealthTech Innovations",
+        "role": "Mobile App Developer Intern",
+        "min_cgpa": 7.2,
+        "skills": ["Flutter", "Dart", "UI/UX Design", "APIs"],
+        "description": "Develop and enhance mobile applications for healthcare solutions."
+    },
+    {
+        "id": "job_007",
+        "company": "CyberSecure Inc.",
+        "role": "Cybersecurity Intern",
+        "min_cgpa": 8.0,
+        "skills": ["Network Security", "Ethical Hacking", "Python", "Risk Assessment"],
+        "description": "Assist in securing company networks and systems against cyber threats."
+    },
+    {
+        "id": "job_008",
+        "company": "AI Labs",
+        "role": "AI Research Intern",
+        "min_cgpa": 8.7,
+        "skills": ["Python", "Deep Learning", "NLP", "TensorFlow"],
+        "description": "Conduct research on advanced AI algorithms and develop prototypes."
+    },
+    {
+        "id": "job_009",
+        "company": "E-Commerce Giants",
+        "role": "Frontend Developer Intern",
+        "min_cgpa": 7.5,
+        "skills": ["HTML", "CSS", "JavaScript", "React"],
+        "description": "Create responsive and user-friendly web interfaces for e-commerce platforms."
+    },
+    {
+        "id": "job_010",
+        "company": "GreenTech",
+        "role": "Environmental Data Analyst Intern",
+        "min_cgpa": 7.9,
+        "skills": ["R", "Python", "Data Analysis", "GIS"],
+        "description": "Analyze environmental data to support sustainability initiatives."
+    },
+    {
+        "id": "job_011",
+        "company": "Quantum Computing Inc.",
+        "role": "Quantum Algorithm Intern",
+        "min_cgpa": 9.0,
+        "skills": ["Quantum Computing", "Python", "Linear Algebra", "Qiskit"],
+        "description": "Develop and test quantum algorithms for various applications."
+    },
+    {
+        "id": "job_012",
+        "company": "Social Media Co.",
+        "role": "Content Moderation Intern",
+        "min_cgpa": 6.5,
+        "skills": ["Communication", "Attention to Detail", "Problem Solving"],
+        "description": "Review and moderate user-generated content to ensure community guidelines are met."
+    },
+    {
+        "id": "job_013",
+        "company": "AutoDrive",
+        "role": "Autonomous Vehicle Intern",
+        "min_cgpa": 8.3,
+        "skills": ["C++", "Computer Vision", "Machine Learning", "Robotics"],
+        "description": "Work on algorithms and systems for autonomous driving technology."
+    },
+    {
+        "id": "job_014",
+        "company": "FinAnalytics",
+        "role": "Financial Analyst Intern",
+        "min_cgpa": 7.6,
+        "skills": ["Excel", "Financial Modeling", "Data Analysis", "Python"],
+        "description": "Assist in financial data analysis and modeling to support business decisions."
+    },
+    {
+        "id": "job_015",
+        "company": "CloudNet",
+        "role": "Cloud Solutions Intern",
+        "min_cgpa": 8.1,
+        "skills": ["AWS", "Azure", "Cloud Architecture", "Python"],
+        "description": "Design and implement cloud-based solutions for various applications."
+    },
+    {
+        "id": "job_016",
+        "company": "BioTech Labs",
+        "role": "Bioinformatics Intern",
+        "min_cgpa": 8.4,
+        "skills": ["Python", "R", "Genomics", "Data Analysis"],
+        "description": "Analyze biological data to support research in genomics and molecular biology."
+    },
+    {
+        "id": "job_017",
+        "company": "EduTech",
+        "role": "E-Learning Developer Intern",
+        "min_cgpa": 7.3,
+        "skills": ["Instructional Design", "eLearning Tools", "Multimedia Development"],
+        "description": "Develop engaging e-learning content and courses for online education platforms."
+    },
+    {
+        "id": "job_018",
+        "company": "LogiTech",
+        "role": "Supply Chain Intern",
+        "min_cgpa": 7.7,
+        "skills": ["Logistics", "Data Analysis", "Inventory Management", "Excel"],
+        "description": "Optimize supply chain processes and analyze logistics data."  
+    },
+    {
+        "id": "job_019",
+        "company": "MediaWorks",
+        "role": "Video Editing Intern",
+        "min_cgpa": 6.8,
+        "skills": ["Video Editing", "Adobe Premiere", "Creativity", "Attention to Detail"],
+        "description": "Edit and produce high-quality video content for various media platforms."
+    },
+    {
+        "id": "job_020",
+        "company": "SmartHome Inc.",
+        "role": "IoT Developer Intern",
+        "min_cgpa": 8.2,
+        "skills": ["C", "Embedded Systems", "IoT Protocols", "Python"],
+        "description": "Develop and test IoT devices and applications for smart home solutions."
+    },
+    {   
+    "id": "job_021",
+        "company": "TravelTech",
+        "role": "UX/UI Design Intern",
+        "min_cgpa": 7.4,
+        "skills": ["UX Design", "UI Design", "Figma", "User Research"],
+        "description": "Design user-friendly interfaces and improve user experience for travel applications."
+    },
+    {
+    "id": "job_022",
+        "company": "AgriTech Solutions",
+        "role": "Agricultural Data Analyst Intern",
+        "min_cgpa": 7.9,
+        "skills": ["Data Analysis", "Python", "R", "Agriculture Knowledge"],
+        "description": "Analyze agricultural data to improve farming practices and crop yields."
+    },
+    {
+    "id": "job_023",
+        "company": "RetailCorp",
+        "role": "Marketing Intern",
+        "min_cgpa": 6.9,
+        "skills": ["Digital Marketing", "SEO", "Content Creation", "Social Media"],
+        "description": "Assist in developing and executing marketing campaigns to promote products."
+    }
+]
